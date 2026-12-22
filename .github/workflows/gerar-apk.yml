@@ -24,7 +24,10 @@ jobs:
 
       - name: Instalar Android SDK
         uses: android-actions/setup-android@v3
-
+      
+      - name: Aceitar licenças Android
+        run: yes | sdkmanager --licenses
+      
       - name: Preparar projeto
         run: |
           unzip -q Cinzas_de_Midgard_Projeto_Android.zip
