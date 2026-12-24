@@ -24,7 +24,7 @@ jobs:
       
       - name: Preparar projeto
         run: |
-          unzip -q Cinzas_de_Midgard_2_Projeto_Android.zip
+          unzip -q Cinzas_de_Midgard_Projeto_Android.zip
           cd cinzas_midgard
           gradle assembleDebug
 
